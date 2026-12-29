@@ -1,0 +1,22 @@
+name: PR title check
+description: Validate the pull request title against Conventional Commits rules
+inputs:
+  types:
+    description: Allowed types, one per line
+    required: false
+  max-length:
+    description: Maximum title length in Unicode code points (default 72)
+    required: false
+  require-scope:
+    description: Require a non-empty scope (default false)
+    required: false
+  config-path:
+    description: Repository-relative JSON path at the pull request base commit
+    required: false
+  token:
+    description: GitHub token for reading config-path
+    required: false
+    default: ${{ github.token }}
+runs:
+  using: node24
+  main: src/main.mts
