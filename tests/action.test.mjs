@@ -78,6 +78,13 @@ test("default, direct and conflicting inputs never contact the API", async (t) =
 	assert.deepEqual(requests, []);
 });
 
+test("types reject trailing whitespace in the last name", async (t) => {
+	const { run } = await fixture(t);
+	await run({ types: "docs\nfix \n" }, title, /without whitespace/);
+	await run({ types: "docs\nfix\t" }, title, /without whitespace/);
+	await run({ types: "docs\nfix\r\n\r\n" });
+});
+
 test("base SHA selects rules on every event, including title edits", async (t) => {
 	const { run, requests, reply } = await fixture(t);
 	for (const required of [false, true]) {

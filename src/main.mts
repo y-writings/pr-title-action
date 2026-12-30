@@ -54,8 +54,10 @@ async function rulesFor(base: Base) {
 		throw new Error("max-length must be a positive integer");
 	if (scope && scope !== "true" && scope !== "false")
 		throw new Error("require-scope must be true or false");
+	const names = types?.split(/\r?\n/u);
+	while (names?.at(-1) === "") names.pop();
 	return parseRules({
-		...(types && { types: types.trimEnd().split(/\r?\n/u) }),
+		...(types && { types: names }),
 		...(limit && { "max-length": Number(limit) }),
 		...(scope && { "require-scope": scope === "true" }),
 	});
