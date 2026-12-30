@@ -98,3 +98,6 @@ jobs:
 
 Node.js 24 で `node --test tests/*.test.mjs` を実行します。
 `mise run check` でリポジトリの lint も実行できます。
+
+エージェント間で作業を引き継ぐ場合は、
+[repo profile と task packet](docs/agent-handoff.md) を参照してください。
