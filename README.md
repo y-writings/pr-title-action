@@ -98,3 +98,5 @@ jobs:
 
 Node.js 24 で `node --test tests/*.test.mjs` を実行します。
 `mise run check` でリポジトリの lint も実行できます。
+
+<!-- Temporary relay verification for PR #4. Do not merge. -->
