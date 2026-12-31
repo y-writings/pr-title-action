@@ -22,7 +22,7 @@ profile、packet、Drive のいずれにも会話原文、秘密情報、個人�
 - **CI** — `gh pr checks <番号>` と PR の Checks でテスト、タイトル検証、
   セキュリティ検査などの最新結果を確認します。
 - **同期** — [Driftline 設定](../.driftline/sync.toml) の同期元は
-  y-writings/templates の main です。CONTRIBUTING、LICENSE、共通設定、
+  yororaji/templates の main です。CONTRIBUTING、LICENSE、共通設定、
   PR テンプレート、共通 workflow、mise 基盤が対象で、README と本書は対象外です。
 - **テスト** — ルートで Node.js 24 の `node --test tests/*.test.mjs` を実行します。
   lint 込みは `mise run check` です。[PR の CI](../.github/workflows/test.yaml)

@@ -34,7 +34,7 @@ jobs:
   semantic-pr:
     runs-on: ubuntu-latest
     steps:
-      - uses: y-writings/pr-title-action@<SHA>
+      - uses: yororaji/pr-title-action@<SHA>
 ```
 
 ## 直接指定
@@ -42,7 +42,7 @@ jobs:
 上のジョブのステップを置き換えます。省略したルールには既定値が適用されます。
 
 ```yaml
-- uses: y-writings/pr-title-action@<SHA>
+- uses: yororaji/pr-title-action@<SHA>
   with:
     types: |
       feat
@@ -64,7 +64,7 @@ jobs:
   semantic-pr:
     runs-on: ubuntu-latest
     steps:
-      - uses: y-writings/pr-title-action@<SHA>
+      - uses: yororaji/pr-title-action@<SHA>
         with:
           config-path: .github/pr-title.json
 ```
